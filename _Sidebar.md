@@ -1,0 +1,5 @@
+* [Installation](install.md)
+* [MariaDB module](module.md)
+* [Connection class](connection.md)
+* [Cursor class](cursor.md)
+* [Connection pooling](pooling.md)
