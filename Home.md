@@ -1,1 +1,1 @@
-Welcome to the mariadb-connector-python wiki!
+# MariaDB Connector/Python

@@ -1,1 +1,0 @@
-# MariaDB Connector/Python
