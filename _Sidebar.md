@@ -1,4 +1,4 @@
-* [MariaDB Connector/Python](Home.md)
+* [MariaDB Connector/Python](Home)
   * [Installation](install.md)
   * [MariaDB module](module.md)
   * [Connection class](connection.md)
