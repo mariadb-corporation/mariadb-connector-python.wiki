@@ -62,7 +62,7 @@ be installed separetly by installing MariaDB Connector/C or MariaDB Server packa
 Make sure you have an up to date version of pip and install it with
 
 ```
-$ pip3 install mariadb-binary
+$ pip3 install --pre mariadb
 ```
 
 ## Test suite
