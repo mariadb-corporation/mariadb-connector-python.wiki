@@ -11,8 +11,6 @@
 
 * MariaDB Connector/C 3.1.5 or newer
 
-:: _build-prerequisits:
-
 ### Build prerequisits
 
 The build prerequisits are required if you MariaDB Connector/C will be
