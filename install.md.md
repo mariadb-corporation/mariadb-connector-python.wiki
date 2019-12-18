@@ -42,7 +42,7 @@ Once everything is in place, run
 $ pip3 install --pre mariadb
 ```
 
-or if you downloaded the source package
+or if you downloaded and unpacked the source package
 
 ```
 $ python setup.py build
