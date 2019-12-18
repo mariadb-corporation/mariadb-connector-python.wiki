@@ -39,7 +39,7 @@ installation.
 Once everything is in place, run
 
 ```
-$ pip3 install mariadb
+$ pip3 install --pre mariadb
 ```
 
 or if you downloaded the source package
