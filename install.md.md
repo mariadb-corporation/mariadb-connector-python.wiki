@@ -1,6 +1,6 @@
 # Installation
 
-## Prerequisits
+## Prerequisites
 
 
 * Python 3 (minimum supported version is 3.6)
@@ -11,9 +11,9 @@
 
 * MariaDB Connector/C 3.1.5 or newer
 
-### Build prerequisits
+### Build prerequisites
 
-The build prerequisits are required if you MariaDB Connector/C will be
+The build prerequisites are required if you MariaDB Connector/C will be
 installed from source distribution package or github.
 
 
