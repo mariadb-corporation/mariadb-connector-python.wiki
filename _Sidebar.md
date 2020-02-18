@@ -1,5 +1,6 @@
 * [MariaDB Connector/Python](Home)
   * [Installation](install.md)
+  * [Basic usage](usage.md)
   * [MariaDB module](module.md)
   * [Connection class](connection.md)
   * [Cursor class](cursor.md)
