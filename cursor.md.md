@@ -210,7 +210,7 @@ Example:
 >>>>>> cursor=conn.cursor()
 >>> cursor.execute("SELECT 1")
 >>> cursor.rowcount
-0
+-1
 >>> rows= cursor.fetchall()
 >>> cursor.rowcount
 1
