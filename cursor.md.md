@@ -202,6 +202,23 @@ execute\*() produced (for DQL statements like SELECT) or affected
 The return value is -1 in case no .execute\*() has been performed
 on the cursor or the rowcount of the last operation cannot be
 determined by the interface.
+For unbuffered cursors (default) the exact number of rows can only be determined after all rows were fetched.
+
+Example:
+
+```
+>>>>>> cursor=conn.cursor()
+>>> cursor.execute("SELECT 1")
+>>> cursor.rowcount
+0
+>>> rows= cursor.fetchall()
+>>> cursor.rowcount
+1
+>>> cursor=conn.cursor(buffered=True)
+>>> cursor.execute("SELECT 1")
+>>> cursor.rowcount
+1
+```
 
 
 #### statement()
