@@ -99,6 +99,26 @@ The supported connection parameters are:
 
 * ssl_enforce – Always use a secure TLS connection
 
+#### mariadb.cursor(buffered=None, dictionary=None, named_tuple=None, cursor_type=0, prepared=None, prefetch_rows=1)
+Returns a new cursor object for the current connection.
+
+Parameters have to be provided as a set of keyword arguments:
+
+* buffered - Specifies if the entire result set will be stored. Default is None.
+* dictionary - return fetch results as a dictionary. Default is None.
+* named_tuple - return fetch results as a named tuple. Default is None.
+* cursor_type - cursor type (only supported parameters are 0 (=no cursor) and mariadb.CURSOR_TYPE_READ_ONLY
+* prefetch_rows - the number of rows for prefetch (default is 1). This can only be used cursor type mariadb.CURSOR_TYPE_READ_ONLY.
+    
+By default the result will be unbuffered, which means before executing another
+statement with the same connection the entire result set must be fetched.
+    
+fetch methods of the cursor class by default return result set values as a tuple, unless
+named_tuple or dictionary was specified. The latter one exists for compatibility reasons
+and should be avoided due to possible inconsistency in case two or more fields in a
+result set have the same name.
+    
+If cursor_type is set to mariadb.CURSOR_TYPE_READ_ONLY, a cursor is opened for the statement invoked with cursors execute() method.
 
 #### mariadb.ConnectionPool(\*\*kwargs)
 Creates a connection pool and returns a ConnectionPool object.
